@@ -1,0 +1,242 @@
+Lean 4.36.0, x86_64-w64-windows-gnu, local verification
+Prellberg 40 x 40. Compiler input SHA-256 digests.
+Tables.lean 9f2ab7af513ed07f3bf1715aa08e816fd686c5806bccc0b9434339692a1c34e1
+Compute.lean ac1b90b0e0a7128040e626f495f50e91a9b9f972948b8be3ac0456d65e10ade0
+Run.lean f21831d8db2549cc24b8b92b9827620f6431113db60734aeae6c08ff5569e426
+Plan.lean e16815777b5cf14d02d744d0717062c5a38666160c62a9708e8d8355a17d45be
+Separate build: all 12 .olean, .c and .o hashes identical.
+Angular groups (14 Lean workers). B000 was rebuilt by kernel reduction separately.
+Times below are measured wall seconds for individual invocations and are not mathematical inputs.
+PASS B000 kernel rebuild, untimed
+PASS B250 306.407s
+PASS B150 107.625s
+PASS B160 132.89s
+PASS B170 202.266s
+PASS B180 115.141s
+PASS B190 203.421s
+PASS B200 174.844s
+PASS B210 170.641s
+PASS B220 208.312s
+PASS B230 206.203s
+PASS B240 190.719s
+PASS B260 226.141s
+PASS B270 197.265s
+PASS B280 181.844s
+PASS B290 159.156s
+PASS B300 125.0s
+PASS B310 175.079s
+PASS B320 160.171s
+PASS B010 1.438s
+PASS B020 1.359s
+PASS B030 1.266s
+PASS B040 1.781s
+PASS B050 4.406s
+PASS B060 5.063s
+PASS B070 7.484s
+PASS B080 8.391s
+PASS B090 9.656s
+PASS B100 8.672s
+PASS B101 1.859s
+PASS B110 9.563s
+PASS B111 39.562s
+PASS B120 12.391s
+PASS B121 40.391s
+PASS B130 49.25s
+PASS B131 90.468s
+PASS B140 54.907s
+PASS B141 41.156s
+PASS B151 59.859s
+PASS B161 46.532s
+PASS B171 54.64s
+PASS B181 45.781s
+PASS B191 40.672s
+PASS B201 39.11s
+PASS B202 1.875s
+PASS B211 36.843s
+PASS B212 2.954s
+PASS B221 35.39s
+PASS B222 4.016s
+PASS B231 34.078s
+PASS B232 4.609s
+PASS B241 31.907s
+PASS B242 5.468s
+PASS B251 29.141s
+PASS B252 6.016s
+PASS B261 28.25s
+PASS B262 7.031s
+PASS B271 28.75s
+PASS B272 7.359s
+PASS B281 28.203s
+PASS B282 8.25s
+PASS B291 24.625s
+PASS B292 8.266s
+PASS B301 28.609s
+PASS B302 10.828s
+PASS B303 1.875s
+PASS B311 30.844s
+PASS B312 14.281s
+PASS B313 2.782s
+PASS B321 27.437s
+PASS B322 17.86s
+PASS B323 4.812s
+PASS B330 146.063s
+PASS B331 30.531s
+PASS B332 18.469s
+PASS B333 4.468s
+PASS B340 116.313s
+PASS B341 44.032s
+PASS B342 22.703s
+PASS B343 5.984s
+PASS B350 106.406s
+PASS B351 42.532s
+PASS B352 22.093s
+PASS B353 7.485s
+PASS B360 80.235s
+PASS B361 50.625s
+PASS B362 22.062s
+PASS B363 8.578s
+PASS B370 74.219s
+PASS B371 38.297s
+PASS B372 22.797s
+PASS B373 17.859s
+PASS B380 63.875s
+PASS B381 82.219s
+PASS B382 26.531s
+PASS B383 40.313s
+PASS B390 39.0s
+PASS B391 61.625s
+PASS B392 38.359s
+PASS B393 73.391s
+100 groups, 96 native, 4 kernel, 802 positive representatives, 205312 initial squares.
+
+Per-module build of the mathematical proof
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PASS Data 30.484s
+PASS LineTable 43.579s
+PASS Mass 28.828s
+PASS Lines 32.859s
+PASS Bernstein 31.031s
+PASS Blend 30.562s
+PASS Walls 30.360s
+PASS Rays 32.937s
+PASS Bands 30.735s
+PASS Lattice 31.750s
+PASS Buffer 30.906s
+PASS Scan 37.406s
+PASS Geometry 43.016s
+PASS Clock 41.000s
+PASS Donors 41.047s
+PASS Scene 34.484s
+PASS Grid 38.016s
+PASS Variation 39.453s
+PASS Leading 41.328s
+PASS Angular 40.984s
+PASS Pairs 32.344s
+PASS Spatial 38.953s
+PASS Scale 37.563s
+PASS Extremal 27.937s
+PASS BlockCases 31.672s
+PASS theory 37.453s
+
+Assembly and post-checks
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PASS Certificate 15.438s
+PASS Result 15.703s
+PASS axioms 16.328s
+PASS replay 25.828s
+
+Isolated rebuild of imported project modules
+pass 0 WavefrontProgress.lean 47.531 s
+pass 1 JointScan.lean 30.062 s
+pass 2 JointScanStopping.lean 30.234 s
+pass 3 JointScanRetirement.lean 30.282 s
+pass 4 JointScanGeometry.lean 30.296 s
+pass 5 JointScanMixed.lean 31.516 s
+pass 6 JointScanLedger.lean 30.468 s
+pass 7 JointScanPath.lean 29.578 s
+pass 8 JointScanPaper.lean 41.156 s
+pass 9 JointScanTests.lean 38.078 s
+pass 10 JointScanMixedPaper.lean 41.015 s
+pass 11 JointScanPairLimit.lean 38.359 s
+pass 12 JointScanCorrelation.lean 35.313 s
+pass 13 JointScanWeightBound.lean 35.859 s
+pass 14 JointScanLineFactor.lean 39.047 s
+pass 15 JointScanLineLimit.lean 41.64 s
+pass 16 JointScanLineRatio.lean 42.829 s
+pass 17 JointScanLineSpending.lean 31.421 s
+pass 18 JointScanMomentSum.lean 35.219 s
+pass 19 JointScanLineMoment.lean 35.344 s
+pass 20 JointScanLineAccounting.lean 29.859 s
+pass 21 JointScanLemmaThree.lean 30.625 s
+pass 22 JointScanWitnesses.lean 37.797 s
+pass 23 JointScanGroupedMoment.lean 32.906 s
+pass 24 JointScanWitnessGroups.lean 34.828 s
+pass 25 JointScanDistinct.lean 37.453 s
+pass 26 JointScanPairMoment.lean 31.781 s
+pass 27 JointScanRetirementRisk.lean 32.86 s
+pass 28 PairFamilyBound.lean 31.25 s
+pass 29 JointScanEarlierPairs.lean 33.5 s
+pass 30 JointScanRootedWord.lean 33.125 s
+pass 31 ProfileCap.lean 34.672 s
+pass 32 SweepApplication.lean 36.297 s
+pass 33 SweepLimit.lean 33.968 s
+pass 34 JointScanLineMass.lean 36.11 s
+pass 35 JointScanShortLines.lean 33.828 s
+pass 36 SweepTails.lean 34.203 s
+pass 37 JointScanActualRisk.lean 33.344 s
+pass 38 JointScanActualWord.lean 33.843 s
+pass 39 PencilCounts.lean 32.641 s
+pass 40 PencilOverlap.lean 31.922 s
+pass 41 PencilLabels.lean 31.218 s
+pass 42 PencilPrices.lean 34.0 s
+pass 43 PencilDecay.lean 48.062 s
+pass 44 PencilBudget.lean 34.344 s
+pass 45 JointScanLineTail.lean 35.188 s
+pass 46 JointScanPairTail.lean 31.953 s
+pass 47 JointScanCancellation.lean 33.609 s
+pass 48 ExceptionalPairMass.lean 35.36 s
+pass 49 SplitMomentSum.lean 27.828 s
+pass 50 PairWords.lean 31.953 s
+pass 51 PairWordGeometry.lean 35.157 s
+pass 52 OrderedSweep.lean 46.703 s
+pass 53 UniversalSweep.lean 49.266 s
+pass 54 UniversalCorners.lean 19.609 s
+pass 55 MovingDeadline.lean 18.25 s
+ALL SUPPORT PASS 56
+
+Isolated rebuild of proof modules
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PASS Data 33.438s
+PASS LineTable 48.109s
+PASS Mass 33.125s
+PASS Lines 34.391s
+PASS Bernstein 37.359s
+PASS Blend 35.500s
+PASS Walls 36.688s
+PASS Rays 36.484s
+PASS Bands 34.094s
+PASS Lattice 36.093s
+PASS Buffer 33.375s
+PASS Scan 34.719s
+PASS Geometry 35.766s
+PASS Clock 34.672s
+PASS Donors 34.453s
+PASS Scene 32.953s
+PASS Grid 38.703s
+PASS Variation 34.391s
+PASS Leading 31.047s
+PASS Angular 34.984s
+PASS Pairs 31.531s
+PASS Spatial 37.656s
+PASS Scale 36.672s
+PASS Extremal 33.313s
+PASS BlockCases 37.578s
+PASS theory 34.969s
+
+Compiler messages from support modules (unchanged original sources)
+Conjectures\NoThreeInLine\DensityGain\PencilDecay.lean:69:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Conjectures\NoThreeInLine\DensityGain\PencilDecay.lean:69:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

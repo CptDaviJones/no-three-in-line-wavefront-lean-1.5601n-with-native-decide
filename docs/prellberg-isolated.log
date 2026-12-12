@@ -1,0 +1,24 @@
+All 187 source files agree, including the 100 group definitions.
+Isolated assembly with 56 rebuilt support modules, 4 integer checker modules and 25 mathematical modules.
+The original project is excluded from LEAN_PATH.
+All 12 checker artifacts (.olean, .c, .o) match across builds.
+All 25 mathematical modules produced identical .olean files.
+Independent pilot in the unpacked source tree: B000, B040, B050 reproduced byte-for-byte.
+Numerical results for full assembly come from the original 100 group evaluations, reused after digest checks.
+PASS Certificate 14.500s
+PASS Result 17.031s
+PASS axioms 16.578s
+PASS replay 26.157s
+Theory dependency: Wavefront.Prellberg.AllBlocks.eventually
+Wavefront.Prellberg.AllBlocks.exact uses all 12 selected lemmas and 0 required numerical axioms.
+Each numerical axiom has exactly the expected proposition and group indices.
+Conjectures.NoThreeInLine.PrellbergExact uses all 14 selected lemmas and 96 required numerical axioms.
+Conjectures.NoThreeInLine.PrellbergTheorem1 uses all 14 selected lemmas and 96 required numerical axioms.
+Conjectures.NoThreeInLine.PrellbergEventually uses all 14 selected lemmas and 96 required numerical axioms.
+Conjectures.NoThreeInLine.Prellberg15601 uses all 14 selected lemmas and 96 required numerical axioms.
+ISOLATED RECHECK PASSED.
+Certificate.olean identical for both builds.
+Result.olean identical for both builds.
+theory.log identical for both builds.
+axioms.log identical for both builds.
+replay.log identical for both builds.

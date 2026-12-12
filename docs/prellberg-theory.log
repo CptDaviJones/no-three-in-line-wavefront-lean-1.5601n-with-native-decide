@@ -1,0 +1,13 @@
+'Wavefront.Sweep.clock_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.Check.budget_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.Check.scene_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.Results.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.AllBlocks.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.AllBlocks.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.AllBlocks.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wavefront.Prellberg.exact_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Wavefront.Prellberg.AllBlocks.exact (h : AllBlocks) :
+  exactBound ≤ Filter.liminf (fun n => ↑(maxPoints n) / ↑n) Filter.atTop
+Wavefront.Prellberg.AllBlocks.eventually (h : AllBlocks) {c : ℝ} (hc : c < exactBound) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ S, Legal n S ∧ c * ↑n ≤ ↑S.card

@@ -1,0 +1,8 @@
+ThomasPrellberg/no-three-in-line-wavefront-certificate 4484667001fc1735b639f91b60df1b3fec708551
+h.in: 40 x 40, SHA-256 ab4cb6874e6927d74b2eacaf9d4de473fbfc25386b242f26f710cb60f94b0ec5
+t.in: 41 x 41, SHA-256 004c26edbf39ab8d4bfcc063c04a6f90ffcafb555085b24e48285ca9e8ec2df2
+sum = 24961591174 maximum = 55661110
+positive cells = 1569
+representatives = 802
+groups = 100 nonempty = 96
+All table and group checks passed.

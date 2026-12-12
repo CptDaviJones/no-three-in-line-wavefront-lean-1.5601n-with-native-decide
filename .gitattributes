@@ -1,4 +1,12 @@
+# Use LF for ordinary text in checkouts and source archives on all platforms.
+* text=auto eol=lf
 *.lean text eol=lf
 *.md text eol=lf
 *.toml text eol=lf
 *.json text eol=lf
+
+# Keep the exact bytes recorded during the Lean build. Tables.lean has
+# 98 CRLF and 3 LF endings. The two original logs use CRLF throughout.
+Conjectures/NoThreeInLine/Prellberg/Tables.lean -text !eol whitespace=cr-at-eol
+docs/prellberg-inputs.log -text !eol whitespace=cr-at-eol
+docs/prellberg-theory-replay.log -text !eol whitespace=cr-at-eol

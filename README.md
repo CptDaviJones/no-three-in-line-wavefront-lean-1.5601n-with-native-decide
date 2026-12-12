@@ -12,6 +12,12 @@ $$
 
 This is the exact constant in [Thomas Prellberg's note of 11 December 2026](https://github.com/ThomasPrellberg/no-three-in-line-wavefront-certificate/tree/4484667001fc1735b639f91b60df1b3fec708551). In particular, `Conjectures.NoThreeInLine.PrellbergTheorem1` proves the stated strict inequality with $1.56010135$. The theorem `Conjectures.NoThreeInLine.Prellberg15601` spells out the determinant condition and the bound $1.5601n$ for every sufficiently large integer $n$.
 
+## Verify the source files
+
+Run `python tools/verify_checksums.py` in a fresh checkout or an extracted source archive (Python 3.9+). This checks every listed file against `SHA256SUMS.txt`. To recompute the proof, follow the separate steps below.
+
+In `V1.0.0`, Git normalized the line endings of `Tables.lean` and two logs, causing three checksum mismatches. `V1.0.1` preserves the original build inputs and logs byte for byte, including the mixed line endings in `Tables.lean`. All table entries and proof statements are unchanged.
+
 ## Recompute the full proof
 
 Use a fresh directory, the pinned Lean 4.36.0 toolchain and Python 3.9 or later. No additional Python packages are needed.
@@ -34,5 +40,7 @@ The four final theorems have **no hypotheses left**. Four empty groups use kerne
 ## 中文速览
 
 [最终定理](Conjectures/NoThreeInLine/Prellberg/Result.lean)给出精确下极限界，并证明对所有充分大的边长 $n$，至少能放置 $1.5601013769n$ 个无三点共线的格点。证明使用教授原始的两张整数表，无须运行上游 C++ 验证器。
+
+在项目根目录运行 `python tools/verify_checksums.py` 可逐文件核对 SHA-256。`V1.0.1` 修复了 Git 自动转换换行符导致的三处校验不符。表格和两份日志保留了原始构建时的字节。校验文件不执行 Lean 证明。
 
 请在解压后的项目根目录执行上面的四条命令。单独执行 `lake build` 可以核验从有限检查成立到精确下界的推导。要核验完整结果，需继续运行数值计算和组装。96 个非空组使用 `native_decide`，具体信任范围见[中文说明](docs/prellberg-15601.md)。
